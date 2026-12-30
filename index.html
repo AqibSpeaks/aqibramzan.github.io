@@ -967,14 +967,15 @@ footer {
 
 /* SCROLL REVEAL */
 .reveal {
-  opacity: 0;
-  transform: translateY(30px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
-}
-
-.reveal.visible {
   opacity: 1;
-  transform: translateY(0);
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero-eyebrow, .hero-name, .hero-title, .hero-desc, .hero-actions, .hero-stats {
+    opacity: 1; animation: none;
+  }
+  .geo-circle, .geo-circle2, .hero-geo svg { animation: none; }
 }
 
 /* RESPONSIVE */
@@ -1020,7 +1021,7 @@ footer {
 
 <!-- NAV -->
 <nav id="nav">
-  <a href="#" class="nav-logo">AR</a>
+  <a href="./" class="nav-logo" aria-label="Aqib Ramzan official portfolio">AR</a>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#services">Services</a></li>
@@ -1039,11 +1040,12 @@ footer {
     <h1 class="hero-name">Aqib<br><em>Ramzan</em></h1>
     <div class="hero-title">Turning ad spend into revenue</div>
     <p class="hero-desc">
-      I am a senior media buyer and digital marketer based in Pakistan, specializing in Meta Ads, Google Ads and TikTok Ads. I manage paid acquisition, creative testing and conversion tracking for eCommerce, SaaS and lead generation clients worldwide.
+      I am Aqib Ramzan, a senior media buyer and digital marketer based in Pakistan, specializing in Meta Ads, Google Ads and TikTok Ads. I manage paid acquisition, creative testing and conversion tracking for eCommerce, SaaS and lead generation clients worldwide. This is my official portfolio, with case studies and practical marketing guides.
     </p>
     <div class="hero-actions">
       <a href="#contact" class="btn btn-gold">Work With Me →</a>
       <a href="#results" class="btn btn-outline">View Results</a>
+      <a href="blog/" class="btn btn-outline">Read My Articles</a>
     </div>
     <div class="hero-stats">
       <div>
@@ -1555,6 +1557,7 @@ footer {
 <footer>
   <div class="footer-logo">Aqib Ramzan</div>
   <div>Media Buyer · Performance Marketer · Available Worldwide</div>
+  <div><a href="blog/" style="color:inherit;">Aqib Ramzan's marketing articles</a></div>
   <div>aqib.qhan@gmail.com</div>
 </footer>
 
